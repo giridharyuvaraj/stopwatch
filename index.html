@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stopwatch-container">
+        <div class="display">00:00:00</div>
+        
+        <div class="controls">
+            <button id="startPauseBtn" class="btn start">Start</button>
+            <button id="lapBtn" class="btn lap" disabled>Lap</button>
+            <button id="restartBtn" class="btn restart">Restart</button>
+        </div>
+
+        <ul class="laps" id="lapsList"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

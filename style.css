@@ -1,0 +1,123 @@
+/* Reset & Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1e);
+    color: #f5f5f7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.stopwatch-container {
+    background: #1c1c1e;
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Time Display */
+.display {
+    font-size: 3.8rem;
+    font-weight: 300;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.btn:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Button Variants */
+.start {
+    background: #28a745;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+.pause {
+    background: #dc3545;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
+}
+
+.lap {
+    background: yellow;
+    color: black;
+}
+.restart {
+    background: #28a745;
+    color: #f5f5f7;
+}
+
+/* Laps Section */
+.laps {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+    border-top: 1px solid #2c2c2e;
+    padding-top: 10px;
+}
+
+/* Scrollbar Styling */
+.laps::-webkit-scrollbar {
+    width: 6px;
+}
+
+.laps::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+/* Lap Item */
+.lap-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+    border-bottom: 1px solid #2c2c2e;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.lap-item:last-child {
+    border-bottom: none;
+}
